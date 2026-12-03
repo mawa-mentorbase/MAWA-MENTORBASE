@@ -1,4 +1,5 @@
 import { MongoClient, type Collection, type Db } from "mongodb";
+import type { ReviewDocument } from "./reviews";
 import type { SiteSettings } from "./settings-store";
 
 declare global {
@@ -26,4 +27,8 @@ export async function getMongoDb(): Promise<Db> {
 
 export async function getSettingsCollection(): Promise<Collection<StoredSettings>> {
   return (await getMongoDb()).collection<StoredSettings>("site_settings");
+}
+
+export async function getReviewsCollection(): Promise<Collection<ReviewDocument>> {
+  return (await getMongoDb()).collection<ReviewDocument>("reviews");
 }

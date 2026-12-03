@@ -11,6 +11,7 @@ import { Features, SectionHeading } from "./Features";
 import { Footer } from "./Footer";
 import { HeroCarousel } from "./HeroCarousel";
 import { Navbar } from "./Navbar";
+import { ReviewsSection } from "./ReviewsSection";
 import { useSettings } from "./SettingsProvider";
 import { TeacherModal } from "./TeacherModal";
 
@@ -52,6 +53,7 @@ export function HomePage() {
         <HeroCarousel />
         <Features />
         <Courses onEnroll={setCourse} />
+        <ReviewsSection />
 
         <section id="contact" className="border-y border-slate-200/80 bg-white px-4 py-16 sm:py-20">
           <div className="mx-auto max-w-4xl">

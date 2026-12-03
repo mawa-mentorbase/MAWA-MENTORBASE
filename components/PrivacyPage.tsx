@@ -25,13 +25,18 @@ export function PrivacyPage() {
           </section>
 
           <section>
+            <h2 className="text-xl font-bold text-navy">Student reviews</h2>
+            <p className="mt-2">If you submit a review, your rating and comment are stored in MongoDB Atlas and published publicly on this website immediately. Providing a display name is optional; if you leave it blank, the review appears as “Anonymous.” Please do not include private or sensitive information. An administrator can remove published reviews. To request removal of a review or ask a question, contact us using the WhatsApp link below.</p>
+          </section>
+
+          <section>
             <h2 className="text-xl font-bold text-navy">Website settings and sign-in</h2>
             <p className="mt-2">Course fees, class durations, quiz content, slideshow images, and other public website settings are stored in MongoDB Atlas so updates can be shared with visitors. The administrator dashboard uses a short-lived, secure, HttpOnly sign-in cookie. Do not include sensitive personal information in WhatsApp inquiries.</p>
           </section>
 
           <section>
             <h2 className="text-xl font-bold text-navy">Children and guardians</h2>
-            <p className="mt-2">A parent or legal guardian should make inquiries on behalf of children. Please share only information needed to respond to the inquiry. The website does not intentionally store student inquiry details.</p>
+            <p className="mt-2">A parent or legal guardian should make inquiries and submit reviews on behalf of children. Please share only information needed to respond and do not include a child&apos;s sensitive information in a public review.</p>
           </section>
 
           <section>

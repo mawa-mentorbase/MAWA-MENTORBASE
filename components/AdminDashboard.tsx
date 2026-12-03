@@ -11,6 +11,7 @@ import { COURSE_QUIZZES, isValidCourseQuizzes, type QuizQuestion } from "@/lib/q
 import { isValidReceivingNumber, whatsappUrl } from "@/lib/whatsapp";
 import { inputClass } from "./Field";
 import { Logo } from "./Logo";
+import { AdminReviewManager } from "./AdminReviewManager";
 import { useSettings } from "./SettingsProvider";
 
 const card = "rounded-2xl border border-slate-200 bg-white p-5";
@@ -395,6 +396,8 @@ function Controls({ onLogout }: { onLogout: () => Promise<void> }) {
         <button type="submit" className={`${primary} w-full`}>Save Course Fees</button>
         <p role="status" aria-live="polite" className="min-h-6 text-center font-semibold text-sage-dark">{feesStatus}</p>
       </form>
+
+      <AdminReviewManager />
 
       <form className={`${card} space-y-4`} onSubmit={saveQuizQuestions}>
         <div>
